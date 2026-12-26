@@ -1,0 +1,119 @@
+{
+  "nav": {
+    "home": "Обо мне",
+    "achievements": "Достижения",
+    "projects": "Проекты",
+    "contact": "Контакты"
+  },
+  "hero": {
+    "tagline": "Frontend Developer & Founder",
+    "cta": "Написать мне"
+  },
+  "about": {
+    "title": "Обо мне",
+    "name": "Шарипова Осия",
+    "bio": "Я Осия Шарипова, 20-летний Frontend Developer из Таджикистана. Работаю с React, JavaScript, Vite и Tailwind CSS, сочетая разработку с UI/UX и дизайном.\n\nЯ прошла программы по frontend-разработке в Kavsar Academy, Alif Academy и Techno Hub, участвовала в хакатонах и IT-инициативах, включая Founders School Vol. 3, HB Hack Day '26 и NTA 4.0, а также работаю над собственными startup-проектами.\n\nСейчас изучаю AI-powered продукты, vibe coding и backend-разработку, продолжаю развиваться в разработке и предпринимательстве.",
+    "roleLabel": "Роль",
+    "roleValue": "Frontend Developer / Founder",
+    "focusLabel": "Фокус",
+    "focusValue": "Интерфейсы · Продукты · Стартапы",
+    "locationLabel": "Локация",
+    "locationValue": "Удалённо · Без границ",
+    "educationLabel": "Образование",
+    "educationValue": "Самообучение · Практика на реальных проектах",
+    "photoAlt": "Ой забыла, тут должна быть моя фотография, но я ещё не придумала, какую именно. Пока что оставлю это место пустым. Извини хехе...",
+    "photoCaption": "создаю то, чего ещё не существовало, а какое то фото выбрать — не смогла..."
+  },
+  "whatIBuild": {
+    "title": "Чем я занимаюсь",
+    "description": "Соединяю разработку и предпринимательское мышление: не просто верстаю интерфейсы по макету, а думаю о продукте целиком — от идеи и пользователя до готового решения, которое реально работает.",
+    "interfaceTitle": "Интерфейсы",
+    "interfaceText": "Чистые, отзывчивые UI на React и Tailwind — с вниманием к деталям, доступности и анимации.",
+    "productsTitle": "Продукты",
+    "productsText": "От идеи до рабочего прототипа: проектирую логику, собираю MVP, довожу до состояния, которым удобно пользоваться.",
+    "startupsTitle": "Стартапы",
+    "startupsText": "Смотрю на разработку глазами фаундера — что нужно бизнесу и пользователю прямо сейчас, а что подождёт."
+  },
+  "skills": {
+    "title": "Стек",
+    "description": "Инструменты, с которыми я работаю каждый день — от вёрстки и логики интерфейсов до базовых языков программирования."
+  },
+  "achievements": {
+    "title": "Достижения",
+    "subtitle": "Сертификаты и дипломы"
+  },
+  "projects": {
+    "title": "Проекты",
+    "subtitle": "Живые демо и код на GitHub",
+    "viewCode": "Код на GitHub",
+    "viewDemo": "Демо",
+    "moreText": "Это не всё — остальные проекты и эксперименты смотри на GitHub.",
+    "moreOnGithub": "Больше проектов на GitHub",
+    "items": [
+      {
+        "title": "Hogwarts Sorting Game",
+        "desc": "Игра-распределение по факультетам Хогвартса — отвечаешь на вопросы, алгоритм решает, в каком факультете тебе место.",
+        "tags": [
+          "JavaScript",
+          "HTML",
+          "CSS"
+        ],
+        "demo": "https://hogwarts-sorting-game.netlify.app",
+        "url": "https://github.com/osiya01/Hogwarts-sorting-game"
+      },
+      {
+        "title": "Kayhon Cargo",
+        "desc": "Сайт карго-компании KAYHON CARGO — доставка товаров из Китая в Таджикистан.",
+        "demo": "https://kayhoncargo.netlify.app",
+        "url": "https://github.com/osiya01/kayhon-cargo"
+      },
+      {
+        "title": "ShiftAlt",
+        "desc": "Магазин техники и аксессуаров в Душанбе: клавиатуры, мыши, наушники и компьютерные аксессуары с доставкой по Таджикистану.",
+        "demo": "https://shiftalt.netlify.app",
+        "url": "https://github.com/osiya01/ShiftAlt"
+      },
+      {
+        "title": "Quiz App",
+        "desc": "Интерактивная викторина с вопросами и подсчётом результата в конце.",
+        "tags": [
+          "JavaScript",
+          "HTML",
+          "CSS"
+        ],
+        "demo": "https://quiz-score-game.netlify.app",
+        "url": "https://github.com/osiya01/quiz"
+      },
+      {
+        "title": "To-Do Manager",
+        "desc": "Менеджер задач: добавление, отметка выполненных и удаление дел — классика, доведённая до чистого рабочего состояния.",
+        "tags": [
+          "JavaScript",
+          "HTML",
+          "CSS"
+        ],
+        "demo": "https://to-do-manage-app.netlify.app",
+        "url": "https://github.com/osiya01/to-do-manager"
+      },
+      {
+        "title": "Rock Paper Scissors",
+        "desc": "Игра «Камень, ножницы, бумага» против компьютера со счётом и кнопкой перезапуска.",
+        "demo": "https://rock-paper-scissors-gamebot.netlify.app",
+        "url": "https://github.com/osiya01/rock-paper-scissors"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Контакты",
+    "subtitle": "Открыта для проектов, коллабораций и оффера",
+    "email": "Email",
+    "phone": "Телефон",
+    "github": "GitHub",
+    "telegram": "Telegram",
+    "instagram": "Instagram",
+    "instagramText": "а зачем он нужен?"
+  },
+  "footer": {
+    "made": "Сделанно без кофе и без любви — но с кодом"
+  }
+}

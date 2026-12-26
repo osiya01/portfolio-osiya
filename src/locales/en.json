@@ -1,0 +1,119 @@
+{
+  "nav": {
+    "home": "About",
+    "achievements": "Achievements",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "tagline": "Frontend Developer & Founder",
+    "cta": "Get in touch"
+  },
+  "about": {
+    "title": "About Me",
+    "name": "Osiya Sharipova",
+    "bio": "I'm Osiya Sharipova, a 20-year-old Frontend Developer from Tajikistan. I work with React, JavaScript, Vite and Tailwind CSS, combining development with UI/UX and design.\n\nI've completed frontend programs at Kavsar Academy, Alif Academy and Techno Hub, participated in hackathons and tech initiatives, including Founders School Vol. 3, HB Hack Day '26 and NTA 4.0, and worked on several personal startup projects.\n\nCurrently, I'm exploring AI-powered products, vibe coding and backend development, while continuing to grow as a developer and entrepreneur.",
+    "roleLabel": "Role",
+    "roleValue": "Frontend Developer / Founder",
+    "focusLabel": "Focus",
+    "focusValue": "Interfaces · Products · Startups",
+    "locationLabel": "Location",
+    "locationValue": "Remote · Anywhere",
+    "educationLabel": "Education",
+    "educationValue": "Self-taught · Learning by building",
+    "photoAlt": "Oops, I forgot to add my photo here, but I haven't decided which one yet. For now, I'll leave this space empty. Sorry hehe...",
+    "photoCaption": "building things that should exist, but couldn't decide on a photo yet..."
+  },
+  "whatIBuild": {
+    "title": "What I Build",
+    "description": "I combine development with founder-level thinking: instead of just turning a design into markup, I think about the whole product — from the idea and the user to a solution that actually works.",
+    "interfaceTitle": "Interfaces",
+    "interfaceText": "Clean, responsive UI in React and Tailwind — with attention to detail, accessibility, and motion.",
+    "productsTitle": "Products",
+    "productsText": "From idea to working prototype: I design the logic, build the MVP, and polish it into something people actually want to use.",
+    "startupsTitle": "Startups",
+    "startupsText": "I look at development through a founder's eyes — what the business and the user need right now, and what can wait."
+  },
+  "skills": {
+    "title": "Stack",
+    "description": "The tools I work with every day — from building interfaces to core programming languages."
+  },
+  "achievements": {
+    "title": "Achievements",
+    "subtitle": "Certificates and diplomas"
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Live demos and code on GitHub",
+    "viewCode": "Code on GitHub",
+    "viewDemo": "Live demo",
+    "moreText": "That's not all — check out the rest of my projects and experiments on GitHub.",
+    "moreOnGithub": "More projects on GitHub",
+    "items": [
+      {
+        "title": "Hogwarts Sorting Game",
+        "desc": "A Hogwarts house-sorting game — answer a set of questions and the algorithm decides which house you belong to.",
+        "tags": [
+          "JavaScript",
+          "HTML",
+          "CSS"
+        ],
+        "demo": "https://hogwarts-sorting-game.netlify.app",
+        "url": "https://github.com/osiya01/Hogwarts-sorting-game"
+      },
+      {
+        "title": "Kayhon Cargo",
+        "desc": "Website for the cargo company KAYHON CARGO — delivery of goods from China to Tajikistan.",
+        "demo": "https://kayhoncargo.netlify.app",
+        "url": "https://github.com/osiya01/kayhon-cargo"
+      },
+      {
+        "title": "ShiftAlt",
+        "desc": "A tech and accessories store in Dushanbe: keyboards, mice, headphones and computer accessories with delivery across Tajikistan.",
+        "demo": "https://shiftalt.netlify.app",
+        "url": "https://github.com/osiya01/ShiftAlt"
+      },
+      {
+        "title": "Quiz App",
+        "desc": "An interactive quiz with questions and a final score.",
+        "tags": [
+          "JavaScript",
+          "HTML",
+          "CSS"
+        ],
+        "demo": "https://quiz-score-game.netlify.app",
+        "url": "https://github.com/osiya01/quiz"
+      },
+      {
+        "title": "To-Do Manager",
+        "desc": "A task manager: add, complete, and delete tasks — a classic, done clean.",
+        "tags": [
+          "JavaScript",
+          "HTML",
+          "CSS"
+        ],
+        "demo": "https://to-do-manage-app.netlify.app",
+        "url": "https://github.com/osiya01/to-do-manager"
+      },
+      {
+        "title": "Rock Paper Scissors",
+        "desc": "Rock Paper Scissors against the computer, with a score counter and a restart button.",
+        "demo": "https://rock-paper-scissors-gamebot.netlify.app",
+        "url": "https://github.com/osiya01/rock-paper-scissors"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Open to projects, collabs, and offers",
+    "email": "Email",
+    "phone": "Phone",
+    "github": "GitHub",
+    "telegram": "Telegram",
+    "instagram": "Instagram",
+    "instagramText": "why would you need that?"
+  },
+  "footer": {
+    "made": "Made without coffee and without love — but with code"
+  }
+}
